@@ -10,7 +10,8 @@
     "dev": "node --watch server.js",
     "start": "node server.js",
     "promote-admin": "node scripts/promoteAdmin.js",
-    "test": "node --test"
+    "test": "node --test",
+    "build": "echo Backend build completed"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
